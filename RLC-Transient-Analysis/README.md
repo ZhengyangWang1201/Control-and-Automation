@@ -6,12 +6,12 @@ Analyze the transient and frequency responses of a second-order RLC circuit unde
 
 ## System Parameters
 
-| Parameter | Value |
+## System Parameters
 
-| Source Voltage | 125 V |
-| Resistance | 25 Ω |
-| Inductance | 0.08 H |
-| Capacitance | 80 μF |
+- Source Voltage: 125 V
+- Resistance: 25 Ω
+- Inductance: 0.08 H
+- Capacitance: 80 μF
 
 ## Methodology
 
