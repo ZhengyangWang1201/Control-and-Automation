@@ -6,7 +6,7 @@ Analyze the transient and frequency responses of a second-order RLC circuit unde
 
 ## System Parameters
 
-## System Parameters
+
 
 - Source Voltage: 125 V
 - Resistance: 25 Ω
@@ -39,3 +39,7 @@ The system exhibits a stable, damped oscillatory response.
 
 Zhengyang Wang
 Tomsk Polytechnic University
+
+## Worksheet
+
+[Mathcad worksheet](rlc-transient-response.xmcd) contains the transient and frequency-response calculations.
