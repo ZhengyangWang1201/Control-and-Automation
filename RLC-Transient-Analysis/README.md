@@ -26,3 +26,15 @@ The chart is a fresh calculation from these equations over 30 ms. The worksheet 
 The PDF displays saved Mathcad regions. Open the XMCD in Mathcad to change parameters and recalculate.
 
 Zhengyang Wang · Tomsk Polytechnic University
+
+## Reproduce the calculation
+
+Run `python verify.py` with NumPy installed. The [verification script](verify.py) compares a fourth-order Runge–Kutta integration with the analytical solution from the system poles over 30 ms.
+
+| Steps | Max voltage difference | Max current difference |
+| ---: | ---: | ---: |
+| 600 | 1.583 × 10⁻⁷ V | 5.178 × 10⁻⁹ A |
+| 1,200 | 9.784 × 10⁻⁹ V | 3.223 × 10⁻¹⁰ A |
+| 2,400 | 6.081 × 10⁻¹⁰ V | 2.010 × 10⁻¹¹ A |
+
+Halving the step reduces both differences by a factor close to 16, as expected for fourth-order integration. This checks numerical agreement within the model.
