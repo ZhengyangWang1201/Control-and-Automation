@@ -1,4 +1,18 @@
-# Control Systems
+# Control and automation
+
+## Simulation and control
+
+| Project | Result | Verification |
+| --- | --- | --- |
+| [Conveyor sorting](conveyor-sorting) | 23 offline PLC scenarios passed | [Structured Text checks](conveyor-sorting/verify.py) |
+| [Tank regulation](tank-regulation) | 50 m³ cutoff at 24.9147 s | [Three Simulink runs](tank-regulation/run_lab3.m) |
+| [DC motor](dc-motor) | Three operating cases across four models | [Comparison table](dc-motor/results/summary.csv) |
+| [PI speed control](pi-speed-control) | 12.50 rad/s at 2 s | [Euler and transfer-function comparison](pi-speed-control/step.png) |
+| [Physical pendulum](physical-pendulum) | 1.583 s settling time | [Simscape and ODE45](physical-pendulum/comparison.png) |
+
+[![Tank regulation](tank-regulation/volumes.png)](tank-regulation)
+
+## Circuit and feedback analysis
 
 | Project | Result | Calculation or model |
 | --- | --- | --- |
@@ -8,35 +22,3 @@
 | [Second-order dynamics](second-order-dynamics) | Final position 0.2 | [Multisim diagram](second-order-dynamics/multisim-block-diagram.pdf) |
 
 [![Computed RLC response](RLC-Transient-Analysis/response.png)](RLC-Transient-Analysis)
-
-A collection of control engineering projects and laboratory work developed during my undergraduate studies at Tomsk Polytechnic University.
-
-## Technical Areas
-
-- Mathematical Modeling
-- Transfer Functions
-- State-Space Representation
-- System Dynamics
-- Stability Analysis
-- PID Control
-- Transient Response Analysis
-
-## Project Areas
-
-- Electrical Circuit Modeling
-- Mechanical System Modeling
-- DC Motor Control
-- Feedback Control Systems
-
-## Tools
-
-- MATLAB
-- Simulink
-- Mathcad
-- Multisim
-
-## Author
-
-Zhengyang Wang  
-Automation Engineering  
-Tomsk Polytechnic University

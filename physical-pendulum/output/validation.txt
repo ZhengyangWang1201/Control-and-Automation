@@ -1,0 +1,10 @@
+MATLAB 25.2.0.2998904 (R2025b)
+Model: Lab2_V3_Physical_Pendulum
+Simulated duration: 10.000 s
+Initial angle: 56.000000000 deg
+Rod mass: 0.047123890 kg
+Total inertia: 3.412504095 kg*m^2
+Damping: 14.000000 N*m*s/rad
+Max angle error versus nonlinear physical equation: 1.59739033e-09 rad
+2% settling time (interpolated): 1.583389 s
+Simulation status: PASSED
