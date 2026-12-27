@@ -1,8 +1,10 @@
 # Physical pendulum
 
-From a 56° release, the simulated angle entered the 2% band after **1.583 s**. The largest difference between the Simscape Multibody model and an independent ODE45 calculation was **1.60 × 10⁻⁹ rad** over ten seconds.
+From a 56° release, the simulated angle entered and stayed within ±1.12° (2% of the initial angle) after **1.583 s**. The largest difference between the Simscape Multibody model and an independent ODE45 calculation was **1.60 × 10⁻⁹ rad** over ten seconds.
 
-![Angle and numerical discrepancy](comparison.png)
+![Angle and numerical discrepancy](result.png)
+
+[Full ten-second angle trace](comparison.png)
 
 ```math
 J\ddot{\theta}+b\dot{\theta}+g(m_b L + m_r L/2)\sin\theta=0

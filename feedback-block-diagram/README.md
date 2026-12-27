@@ -19,7 +19,9 @@ The source report records a maximum absolute difference of 3.75 × 10⁻¹⁶ ov
 
 ![Simulink model and equivalent branches](model.png)
 
-![Step-response comparison](step-response-comparison.png)
+![Step response and peak deviation](result.png)
+
+The right axis is scaled by 10⁻¹⁶. The visible differences are near floating-point precision. [2,001 samples](samples.csv) · [Original comparison](step-response-comparison.png)
 
 ## Model file
 

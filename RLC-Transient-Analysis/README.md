@@ -2,7 +2,18 @@
 
 A capacitor initially at **125 V** discharges through a second-order network. The current starts at zero, briefly reverses and settles at **1.667 A**.
 
-![Computed capacitor voltage and inductor current](response.png)
+| Signal | Initial value | Steady value | Settling time (±2%) |
+| --- | ---: | ---: | ---: |
+| Capacitor voltage | 125 V | 41.667 V | 15.367 ms |
+| Inductor current | 0 A | 1.667 A | 13.926 ms |
+
+Both signals have a **3.048 ms decay constant**. At that time, each oscillation envelope retains 36.8% of its initial amplitude.
+
+![Voltage and current with decay envelopes, steady levels and settling times](response.png)
+
+**Left** · Green shows the response, orange bounds its oscillation and the blue dotted line marks equilibrium. **Right** · Each dot marks the last entry into the ±2% band around that signal’s steady value. The later crossing sets the settling time for both signals together, **15.367 ms**.
+
+[Regenerate the chart](plot_response.py) with `python plot_response.py` using NumPy and Matplotlib. The script refines the last crossing on a 1 µs grid by bisection and verifies that the envelope is inside the band beyond 30 ms.
 
 ## From the circuit to the response
 

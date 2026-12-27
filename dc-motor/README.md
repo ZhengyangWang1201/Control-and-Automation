@@ -6,7 +6,9 @@ How much does the back-EMF assumption change simulated speed? The no-load MATLAB
 L\dot i=u-Ri-K_e\omega,\qquad J\dot\omega=K_m i-M_c
 ```
 
-![Loaded PID response and differences between models](results/case_3.png)
+![Three operating cases, four speeds per case](result.png)
+
+Compare rows A and D in the first panel for the no-load result. Each panel uses its own speed scale. [Loaded PID time histories](results/case_3.png)
 
 Run [run_lab4](run_lab4.m) from this directory in MATLAB R2025b with Simulink and Simscape Electrical. The [parameter file](lab4_parameters.m) sets the load torque and motor constants. Three scenarios compare four representations. The matched-parameter comparisons check speed and current errors. The native model has a separate steady-state target in the open-loop cases.
 

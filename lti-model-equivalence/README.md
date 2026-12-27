@@ -16,7 +16,9 @@ The inputs are x1(t) = 0.5 exp(-t) and x2(t) = cos(2t), with zero initial state.
 
 The analytical response is obtained by partial-fraction expansion. An equivalent state-space realization is integrated with Mathcad's fixed-step Runge-Kutta solver (rkfixed) over 0–10 s using 1,000 steps. On that grid the worksheet reports a maximum absolute difference of 1.294291 × 10^-9 between the two responses. This is a comparison for the stated inputs and grid, not a general error bound.
 
-![Analytical and state-space response comparison](response-comparison.png)
+![Analytical and state-space response comparison](result.png)
+
+The plot rounds the peak to **1.29 × 10⁻⁹**. [1,001 samples and stored differences](samples.csv)
 
 ## Files
 

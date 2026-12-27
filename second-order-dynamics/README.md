@@ -16,6 +16,10 @@ Mathcad uses `rkfixed` over 0 to 10 with a 10,000-step parameter, then plots pos
 
 ## Outputs
 
+![Analytical step response](result.png)
+
+The dashed reference is the steady position **0.2**, obtained by setting both derivatives to zero. The screenshot below shows the separate Multisim run.
+
 The worksheets show the state response and acceleration over the simulation interval. The Multisim schematic provides a block-diagram implementation of the same second-order model.
 
 ![Multisim transient response](multisim-transient-response.png)

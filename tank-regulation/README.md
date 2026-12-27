@@ -8,7 +8,9 @@ Three independent simulations use the same tank to compare timed filling, volume
 | [Cutoff](lab3_stop_verified.slx) | 24.9147 s | 50.0000 m³ |
 | [PI control](lab3_pid_verified.slx) | 75 s | 60.0301 m³ |
 
-![Three simulated tank trajectories](volumes.png)
+![Three simulated tank trajectories](result.png)
+
+Orange dots mark the table entries. Each panel has its own time axis. [Original MATLAB output](volumes.png)
 
 ```math
 \dot V=Q_{in}-Q_{out},\qquad u(t)=12e(t)+0.35\int_0^t e(\xi)\,d\xi

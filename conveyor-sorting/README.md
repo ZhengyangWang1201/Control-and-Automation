@@ -2,7 +2,9 @@
 
 The controller accepts cabinet and HMI commands, tracks up to 64 workpieces and keeps outlet counts separate from routing state. A missing speed link blocks startup. A normal count reset preserves parts already in transit.
 
-![Recorded outlet counts and HMI agreement](counts.png)
+![Recorded outlet counts and HMI agreement](result.png)
+
+The four final counts are **5 + 7 + 2 + 12 = 26**. The counter increased by 20 during the recording. [Individual outlet histories](counts.png)
 
 ```math
 \Delta t_{belt}=k\Delta t,\qquad N_{HMI}=\sum_{i=1}^{4} n_i
