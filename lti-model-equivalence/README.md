@@ -5,9 +5,9 @@ A two-input, one-output linear time-invariant model is evaluated in two forms: a
 ## Model
 
 
-$$
+```math
 Y(s)=\frac{(2s+10)X_1(s)+5X_2(s)}{(s+2)(s+3)(s+5)}
-$$
+```
 
 
 The inputs are x1(t) = 0.5 exp(-t) and x2(t) = cos(2t), with zero initial state. The transfer functions share the denominator s^3 + 10s^2 + 31s + 30; their numerators are 2s + 10 and 5, respectively.

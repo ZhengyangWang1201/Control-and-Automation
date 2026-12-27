@@ -1,8 +1,8 @@
 # Second-Order Dynamics: Numerical and Block-Diagram Modeling
 
-$$
+```math
 3\ddot{x}+5\dot{x}+5x=1,\qquad x(0)=\dot{x}(0)=0,\qquad x(\infty)=0.2
-$$
+```
 
 [Calculation (PDF)](mathcad-numerical-solution.pdf) · [Circuit (PDF)](multisim-block-diagram.pdf) · [Multisim source](second-order-model.ms14)
 
