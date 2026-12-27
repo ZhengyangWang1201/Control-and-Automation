@@ -1,5 +1,11 @@
 # Second-Order Dynamics: Numerical and Block-Diagram Modeling
 
+$$
+3\ddot{x}+5\dot{x}+5x=1,\qquad x(0)=\dot{x}(0)=0,\qquad x(\infty)=0.2
+$$
+
+[Calculation (PDF)](mathcad-numerical-solution.pdf) · [Circuit (PDF)](multisim-block-diagram.pdf) · [Multisim source](second-order-model.ms14)
+
 This project models the response of a second-order system to a constant unit input, using Mathcad and NI Multisim. The numerical calculation and a two-integrator feedback model provide complementary views of the same dynamics.
 
 ## Model and method

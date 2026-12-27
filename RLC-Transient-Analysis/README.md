@@ -1,45 +1,28 @@
-# RLC Transient Analysis
+# RLC switching transient
 
-## Objective
+A capacitor initially at **125 V** discharges through a second-order network. The current starts at zero, briefly reverses and settles at **1.667 A**.
 
-Analyze the transient and frequency responses of a second-order RLC circuit under non-zero initial conditions.
+![Computed capacitor voltage and inductor current](response.png)
 
-## System Parameters
+## From the circuit to the response
 
+The source network reduces to $E_e=62.5\,\mathrm{V}$ and $R_e=12.5\,\Omega$. With $R=25\,\Omega$, $L=80\,\mathrm{mH}$ and $C=80\,\mu\mathrm{F}$, Kirchhoff's laws give
 
+$$
+C\frac{du_C}{dt}=i_L-\frac{u_C}{R},\qquad
+L\frac{di_L}{dt}=E_e-R_e i_L-u_C.
+$$
 
-- Source Voltage: 125 V
-- Resistance: 25 Ω
-- Inductance: 0.08 H
-- Capacitance: 80 μF
+The poles are $-328.125\pm j355.962$ per second. The real part gives a decay time of **3.048 ms**. At equilibrium the derivatives vanish, so
 
-## Methodology
+$$
+i_L(\infty)=\frac{E_e}{R+R_e}=1.667\,\mathrm{A},\qquad u_C(\infty)=R i_L(\infty)=41.667\,\mathrm{V}.
+$$
 
-- Kirchhoff's circuit laws
-- Differential equation modeling
-- Laplace transform
-- Transfer function analysis
-- Pole analysis
-- Frequency response and Nyquist plot
+The chart is a fresh calculation from these equations over 30 ms. The worksheet also contains the Laplace-domain and frequency-response calculations.
 
-## Results
+[View calculations (PDF)](rlc-transient-response.pdf) · [Editable Mathcad worksheet](rlc-transient-response.xmcd)
 
-- Steady-state capacitor voltage: 41.667 V
-- Steady-state inductor current: 1.667 A
-- System poles: -328.125 ± j355.962
-- Time constant: 3.048 ms
+The PDF displays saved Mathcad regions. Open the XMCD in Mathcad to change parameters and recalculate.
 
-The system exhibits a stable, damped oscillatory response.
-
-## Tools
-
-- Mathcad
-
-## Author
-
-Zhengyang Wang
-Tomsk Polytechnic University
-
-## Worksheet
-
-[Mathcad worksheet](rlc-transient-response.xmcd) contains the transient and frequency-response calculations.
+Zhengyang Wang · Tomsk Polytechnic University

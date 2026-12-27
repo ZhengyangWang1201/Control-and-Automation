@@ -4,7 +4,11 @@ A two-input, one-output linear time-invariant model is evaluated in two forms: a
 
 ## Model
 
-y''' + 10y'' + 31y' + 30y = 2x1' + 10x1 + 5x2
+
+$$
+Y(s)=\frac{(2s+10)X_1(s)+5X_2(s)}{(s+2)(s+3)(s+5)}
+$$
+
 
 The inputs are x1(t) = 0.5 exp(-t) and x2(t) = cos(2t), with zero initial state. The transfer functions share the denominator s^3 + 10s^2 + 31s + 30; their numerators are 2s + 10 and 5, respectively.
 
@@ -16,7 +20,11 @@ The analytical response is obtained by partial-fraction expansion. An equivalent
 
 ## Files
 
-[Mathcad worksheet](lti-model-comparison.xmcd) — model, analytical response, state-space calculation and plots. Open with Mathcad 15 or a compatible version.
+[View calculations (PDF)](lti-model-comparison.pdf) · [Editable Mathcad worksheet](lti-model-comparison.xmcd)
+
+The PDF displays saved Mathcad regions. Open the XMCD in Mathcad to change parameters and recalculate.
+
+
 
 [Response comparison](response-comparison.png) — overlay of the two responses.
 
